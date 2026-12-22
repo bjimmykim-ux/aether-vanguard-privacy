@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · Privacy Policy — Aether Vanguard: Starfall Protocol</title>
+<!--
+  Aether Vanguard: Starfall Protocol — Google Play 개인정보처리방침 (단일 HTML, 외부 리소스 없음)
+  · 이 파일 하나를 GitHub Pages / Google Sites / Cloudflare Pages 등에 올리고 그 URL을
+    Play Console > 앱 콘텐츠 > 개인정보처리방침에 붙여넣습니다. (docs/play-console-checklist.md 참고)
+  · 기준 빌드: v1.0.0 (로컬 저장소만 사용, 외부 서버 전송 없음, AdMob/IAP/온라인 랭킹 미연동)
+  · 시행일: 2026-12-22
+-->
+<style>
+  :root {
+    --bg: #060913;
+    --panel: #0d1428;
+    --panel2: #101a34;
+    --line: #1e3159;
+    --text: #dbe7ff;
+    --muted: #93a8cc;
+    --cyan: #6fdcff;
+    --amber: #ffd166;
+    --pink: #ff8ac2;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(900px 420px at 12% -8%, rgba(40, 96, 190, .28), transparent 60%),
+      radial-gradient(700px 380px at 96% 8%, rgba(120, 48, 170, .22), transparent 60%),
+      var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Roboto, Arial, sans-serif;
+    line-height: 1.72;
+    font-size: 16px;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 36px 22px 80px; }
+  header.hero {
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px 28px 24px;
+    background: linear-gradient(180deg, rgba(20, 34, 70, .92), rgba(9, 14, 30, .92));
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+  }
+  .kicker { letter-spacing: .28em; font-size: 12px; font-weight: 700; color: var(--cyan); text-transform: uppercase; }
+  h1 { margin: 10px 0 4px; font-size: 30px; line-height: 1.25; }
+  h1 small { display: block; font-size: 16px; font-weight: 500; color: var(--muted); margin-top: 6px; }
+  .meta { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .meta div { background: rgba(8, 13, 28, .7); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 13.5px; color: var(--muted); }
+  .meta b { color: var(--text); font-weight: 600; }
+  nav.toc { margin: 22px 0 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav.toc a { font-size: 13px; color: var(--cyan); text-decoration: none; border: 1px solid var(--line); padding: 5px 10px; border-radius: 999px; background: rgba(13, 20, 40, .7); }
+  nav.toc a:hover { border-color: var(--cyan); }
+  section {
+    margin-top: 22px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: linear-gradient(180deg, rgba(16, 26, 52, .72), rgba(9, 14, 30, .72));
+    padding: 22px 26px 18px;
+  }
+  section.future { border-color: rgba(255, 209, 102, .45); background: linear-gradient(180deg, rgba(46, 36, 12, .42), rgba(13, 14, 24, .72)); }
+  h2 { font-size: 20px; margin: 0 0 12px; color: #fff; }
+  h2 .num { color: var(--cyan); margin-right: 8px; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 16.5px; margin: 16px 0 6px; color: var(--cyan); }
+  section.future h3 { color: var(--amber); }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0 8px; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .lang-tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 1px 7px; border-radius: 6px; background: rgba(111, 220, 255, .14); color: var(--cyan); border: 1px solid rgba(111, 220, 255, .35); vertical-align: middle; margin-right: 6px; }
+  .en { color: #b8c8e6; }
+  .en h3 { color: #8fb6e8; }
+  .divider { height: 1px; background: linear-gradient(90deg, transparent, var(--line), transparent); margin: 16px 0; }
+  .note { border-left: 3px solid var(--amber); background: rgba(255, 209, 102, .07); padding: 10px 14px; border-radius: 0 10px 10px 0; color: #ffe6ad; font-size: 14.5px; margin: 12px 0; }
+  .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 12px 0 4px; }
+  .summary-grid div { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: rgba(6, 10, 22, .65); font-size: 14px; }
+  .summary-grid b { display: block; font-size: 12px; letter-spacing: .12em; color: var(--cyan); margin-bottom: 4px; }
+  code { background: rgba(111, 220, 255, .1); border: 1px solid rgba(111, 220, 255, .22); padding: 0 5px; border-radius: 5px; font-size: 13.5px; color: #cdeeff; }
+  a { color: var(--cyan); }
+  footer { margin-top: 26px; color: var(--muted); font-size: 13px; text-align: center; }
+  .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; background: rgba(255, 209, 102, .16); color: var(--amber); border: 1px solid rgba(255, 209, 102, .45); }
+  .pill.cyan { background: rgba(111, 220, 255, .12); color: var(--cyan); border-color: rgba(111, 220, 255, .4); }
+  @media print { body { background: #fff; color: #111; } section, header.hero { background: #fff; border-color: #bbb; box-shadow: none; } .en { color: #333; } h2, h3, .en h3 { color: #000; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">Privacy Policy · 개인정보처리방침</div>
+  <h1>
+    Aether Vanguard: Starfall Protocol
+    <small>에테르 뱅가드: 스타폴 프로토콜 — Google Play 앱 개인정보처리방침</small>
+  </h1>
+  <div class="meta">
+    <div><b>앱 이름 / App</b><br>Aether Vanguard: Starfall Protocol<br>에테르 뱅가드: 스타폴 프로토콜</div>
+    <div><b>패키지명 / Package</b><br><code>com.bjimmykim.aethervanguard</code></div>
+    <div><b>시행일 / Effective</b><br>2026-12-22 (v1.0.0 기준)</div>
+    <div><b>문의 / Contact</b><br><a href="mailto:bjimmykim@gmail.com">bjimmykim@gmail.com</a></div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="목차">
+  <a href="#s1">1. 요약 Summary</a>
+  <a href="#s2">2. 수집·저장 항목 Data</a>
+  <a href="#s3">3. 이용 목적 Purpose</a>
+  <a href="#s4">4. 제3자 제공 Sharing</a>
+  <a href="#s5">5. 보관·삭제 Retention</a>
+  <a href="#s6">6. 아동 Children</a>
+  <a href="#s7">7. 보안 Security</a>
+  <a href="#s8">8. 변경 Changes</a>
+  <a href="#s9">9. 문의 Contact</a>
+  <a href="#s10">10. 향후 기능 Future</a>
+</nav>
+
+<!-- ============================================================ -->
+<section id="s1">
+  <h2><span class="num">01</span>요약 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <div class="summary-grid">
+    <div><b>외부 전송 · OFF-DEVICE</b>없음 · None</div>
+    <div><b>수집 항목 · COLLECTED</b>없음 · None</div>
+    <div><b>광고 · ADS</b>없음 (v1.0.0) · None</div>
+    <div><b>계정 · ACCOUNT</b>없음 · None</div>
+    <div><b>저장 위치 · STORAGE</b>기기 내부만 · On-device only</div>
+  </div>
+
+  <h3><span class="lang-tag">KO</span>한눈에 보기</h3>
+  <p><strong>에테르 뱅가드: 스타폴 프로토콜</strong>(이하 "앱")은 이용자의 개인정보를 수집하거나 외부 서버로 전송하지 않습니다. 앱은 게임 진행 상황과 설정값을 <strong>이용자의 기기 안에만</strong> 저장하며, 개발자나 제3자가 그 내용을 열람할 수 없습니다.</p>
+  <p>현재 버전(v1.0.0)에는 광고 SDK, 인앱 결제, 계정 로그인, 온라인 순위표, 분석 도구가 포함되어 있지 않습니다.</p>
+
+  <div class="divider"></div>
+
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>At a glance</h3>
+    <p><strong>Aether Vanguard: Starfall Protocol</strong> (the "App") does not collect personal information or transmit it to any external server. The App stores your game progress and settings <strong>only on your device</strong>; the developer and any third party cannot access that data.</p>
+    <p>Version 1.0.0 does not include advertising SDKs, in-app purchases, account sign-in, online leaderboards or analytics tools.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s2">
+  <h2><span class="num">02</span>기기에 저장되는 정보 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+
+  <h3><span class="lang-tag">KO</span>로컬 저장 항목</h3>
+  <p>앱은 아래 게임 데이터를 기기의 앱 전용 저장소(WebView <code>localStorage</code>)에 저장합니다. 이 데이터는 게임을 실행하는 데 필요한 기능 데이터이며, 그 자체로 개인을 식별하지 않습니다.</p>
+  <ul>
+    <li>게임 진행: 보유 크레딧, 최고 점수, 클리어한 최고 스테이지, 선택한 기체, 해금한 무기, 누적 출격·격추 수</li>
+    <li>격납고 영구 강화 등급(화력·장갑·자석·크레딧), 일일 보급 수령 날짜, 첫 조작 안내 표시 여부</li>
+    <li>사운드 음소거 설정</li>
+  </ul>
+  <p><strong>수집하지 않는 정보:</strong> 이름·이메일·전화번호·주소 등 개인 식별 정보, 위치 정보, 연락처, 사진·파일, 마이크·카메라, 계정 정보는 수집하지 않습니다. 앱은 기기의 위치·연락처·저장소 등에 접근하는 권한을 요청하지 않습니다.</p>
+  <p><strong>외부 전송 없음:</strong> 위 데이터는 기기 밖으로 전송되지 않으며, 개발자가 운영하는 서버는 존재하지 않습니다.</p>
+
+  <div class="divider"></div>
+
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>Locally stored data</h3>
+    <p>The App saves the following game data in its private on-device storage (WebView <code>localStorage</code>). This is functional data needed to run the game and does not identify you.</p>
+    <ul>
+      <li>Progress: credits, best score, highest cleared stage, selected fighter, unlocked weapons, total sorties and kills</li>
+      <li>Hangar upgrade levels (firepower, armor, magnet, credits), last daily supply date, first-time hint flag</li>
+      <li>Sound mute setting</li>
+    </ul>
+    <p><strong>Not collected:</strong> personal identifiers (name, email, phone number, address), location, contacts, photos or files, microphone or camera, and account information. The App does not request location, contacts or storage permissions.</p>
+    <p><strong>No off-device transmission:</strong> the data above never leaves your device, and the developer operates no server.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s3">
+  <h2><span class="num">03</span>이용 목적 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <h3><span class="lang-tag">KO</span>게임 기능 제공 목적으로만 사용</h3>
+  <p>기기에 저장된 데이터는 게임을 다시 열었을 때 진행 상황·설정을 유지하고, 격납고 강화·스테이지 선택·기체 선택 같은 기능을 제공하기 위한 목적으로만 사용됩니다. 마케팅, 프로파일링, 맞춤형 광고에 사용되지 않습니다.</p>
+  <div class="divider"></div>
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>Used only to provide game features</h3>
+    <p>Data stored on your device is used solely to keep your progress and settings when you reopen the game and to provide features such as Hangar upgrades, stage select and fighter select. It is not used for marketing, profiling or personalised advertising.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s4">
+  <h2><span class="num">04</span>제3자 제공 및 공유 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <h3><span class="lang-tag">KO</span>제공하지 않음</h3>
+  <p>앱은 수집하는 개인정보가 없으며, 어떤 데이터도 제3자에게 판매·제공·공유하지 않습니다. 현재 버전에는 광고 네트워크, 분석 서비스, 소셜 로그인 등 데이터를 주고받는 외부 SDK가 연동되어 있지 않습니다.</p>
+  <div class="divider"></div>
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>No sharing</h3>
+    <p>The App collects no personal information and does not sell, provide or share any data with third parties. Version 1.0.0 has no external SDKs (ad networks, analytics, social sign-in) that send or receive data.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s5">
+  <h2><span class="num">05</span>보관 기간 및 삭제 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <h3><span class="lang-tag">KO</span>기기에 남아 있는 동안 보관, 이용자가 직접 삭제</h3>
+  <ul>
+    <li>데이터는 앱을 삭제(제거)하거나, Android 설정 > 앱 > Aether Vanguard > 저장공간 > 데이터 삭제를 실행할 때 즉시 삭제됩니다.</li>
+    <li>개발자 서버에 사본이 없으므로, 별도의 삭제 요청 절차는 필요하지 않습니다.</li>
+  </ul>
+  <div class="divider"></div>
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>Kept while on your device; you delete it at any time</h3>
+    <ul>
+      <li>Data is deleted immediately when you uninstall the App or clear its storage in Android Settings &gt; Apps &gt; Aether Vanguard &gt; Storage &gt; Clear data.</li>
+      <li>No copy exists on any developer server, so there is no separate deletion-request process.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s6">
+  <h2><span class="num">06</span>아동의 개인정보 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <h3><span class="lang-tag">KO</span>13세 이상 대상</h3>
+  <p>앱은 만 13세 이상 이용자를 대상으로 하며, Google Play Families 프로그램에 포함되지 않습니다. 앱은 아동의 개인정보를 의도적으로 수집하지 않으며, 수집하는 개인정보 자체가 없습니다. 보호자께서 앱의 데이터 저장에 대해 문의가 있으면 <a href="mailto:bjimmykim@gmail.com">bjimmykim@gmail.com</a>으로 연락해 주세요.</p>
+  <div class="divider"></div>
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>For ages 13 and up</h3>
+    <p>The App is designed for users aged 13 and older and is not part of the Google Play Families programme. The App does not knowingly collect personal information from children — in fact, it collects no personal information at all. Parents with questions about the App's on-device data may contact <a href="mailto:bjimmykim@gmail.com">bjimmykim@gmail.com</a>.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s7">
+  <h2><span class="num">07</span>안전성 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <h3><span class="lang-tag">KO</span>기기 내부 샌드박스</h3>
+  <p>앱의 데이터는 Android가 앱마다 분리해 관리하는 내부 저장소에 저장됩니다. 앱은 외부 서버와 통신하지 않으며, 광고·결제·분석 목적의 네트워크 요청을 보내지 않습니다.</p>
+  <div class="divider"></div>
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>Android app sandbox</h3>
+    <p>App data is stored in the app's private internal storage, isolated by Android. The App does not communicate with external servers and makes no network requests for ads, payments or analytics.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s8">
+  <h2><span class="num">08</span>방침 변경 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <h3><span class="lang-tag">KO</span>변경 시 이 페이지에 시행일과 함께 게시</h3>
+  <p>기능 추가 등으로 개인정보처리방침이 바뀌면 이 페이지에 변경 내용과 새 시행일을 게시하고, 중요한 변경(예: 광고·결제·서버 도입)은 스토어 등록정보에도 함께 안내합니다. 변경 전에 수집하던 데이터는 없으므로, 변경 전후로 이용자의 기존 데이터가 서버로 이전되는 일은 없습니다.</p>
+  <div class="divider"></div>
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>Posted on this page with an effective date</h3>
+    <p>If this privacy policy changes (for example when new features are added), the change and its new effective date will be posted on this page, and material changes (such as introducing ads, purchases or servers) will also be noted in the store listing. Since no data is collected today, no existing data will be migrated to a server when this policy changes.</p>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="s9">
+  <h2><span class="num">09</span>문의처 <span class="pill cyan">현재 적용 v1.0.0</span></h2>
+  <p><span class="lang-tag">KO</span>개인정보 관련 문의: <strong>김병진 (개인 개발자)</strong> · <a href="mailto:bjimmykim@gmail.com">bjimmykim@gmail.com</a></p>
+  <p><span class="lang-tag">EN</span>Privacy inquiries: <strong>Kim Byeongjin (individual developer)</strong> · <a href="mailto:bjimmykim@gmail.com">bjimmykim@gmail.com</a></p>
+</section>
+
+<!-- ============================================================ -->
+<section id="s10" class="future">
+  <h2><span class="num">10</span>향후 기능 도입 시 적용될 내용 <span class="pill">아직 시행되지 않음 · NOT YET IN EFFECT</span></h2>
+  <div class="note">
+    <strong>안내:</strong> 아래 내용은 <strong>v1.0.0에는 적용되지 않습니다.</strong> AdMob 광고, Google Play 인앱 결제, 온라인 순위표가 실제로 연동된 새 버전을 배포하기 전에 이 섹션을 실제 구현과 맞게 갱신하고 시행일을 올립니다. 그 전까지는 위 1~9 조항만 적용됩니다.<br>
+    <em>The section below does <strong>not</strong> apply to v1.0.0. It will be updated to match the actual implementation and given a new effective date before any release that integrates AdMob ads, Google Play in-app purchases or online leaderboards. Until then, only sections 1–9 apply.</em>
+  </div>
+
+  <h3><span class="lang-tag">KO</span>AdMob 광고를 연동하는 경우</h3>
+  <ul>
+    <li><strong>이용되는 정보:</strong> 광고 ID(Android Advertising ID), 기기 종류·OS 버전·언어·대략적인 지역(IP 기반) 등 광고 표시·측정에 필요한 정보가 Google AdMob을 통해 수집·처리될 수 있습니다.</li>
+    <li><strong>목적:</strong> 보상형 광고(부활·크레딧 2배·리롤·보급) 및 전면광고 제공, 광고 성과 측정, 부정 노출 방지.</li>
+    <li><strong>제3자:</strong> Google Ireland Limited / Google LLC (AdMob). 자세한 내용은 Google의 개인정보처리방침 및 광고 관련 안내를 따릅니다.</li>
+    <li><strong>동의:</strong> EEA·영국·스위스 이용자에게는 Google UMP 동의 양식을 표시하고, 동의 선택에 따라 광고가 제공되도록 합니다. Android 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다.</li>
+    <li><strong>선택 사항:</strong> 보상형 광고는 원할 때만 시청하며, 시청하지 않아도 게임의 기본 콘텐츠를 즐길 수 있습니다.</li>
+    <li><strong>Play 데이터 안전:</strong> "기기 또는 기타 ID(광고 ID) — 수집·광고/마케팅 목적으로 공유"로 양식을 갱신합니다.</li>
+  </ul>
+
+  <h3><span class="lang-tag">KO</span>인앱 결제(Google Play Billing)를 연동하는 경우</h3>
+  <ul>
+    <li>결제는 Google Play가 처리하며, 개발자는 구매 영수증·상품 ID·구매 상태만 확인합니다. 카드 번호 등 결제 수단 정보는 개발자에게 전달되지 않습니다.</li>
+    <li>구매 확인·복원을 위해 영수증 검증을 서버 또는 Google Play Developers API로 수행할 수 있으며, 이 경우 구매 내역이 처리됩니다.</li>
+  </ul>
+
+  <h3><span class="lang-tag">KO</span>온라인 순위표·계정 기능을 연동하는 경우</h3>
+  <ul>
+    <li>순위표에 참여할 때만 닉네임(이용자가 입력한 이름)·점수·클리어 스테이지가 서버에 저장됩니다. 참여하지 않으면 전송되지 않습니다.</li>
+    <li>닉네임·점수는 순위표 공개 목적으로 다른 이용자에게 표시됩니다. 삭제를 원하면 위 문의처로 요청할 수 있습니다.</li>
+  </ul>
+
+  <div class="divider"></div>
+
+  <div class="en">
+    <h3><span class="lang-tag">EN</span>If AdMob advertising is integrated</h3>
+    <ul>
+      <li><strong>Information used:</strong> the Android Advertising ID and ad-serving information such as device model, OS version, language and approximate region (IP-based) may be collected and processed by Google AdMob.</li>
+      <li><strong>Purposes:</strong> serving rewarded ads (revive, 2x credits, reroll, supply drop) and interstitial ads, measuring ad performance, and preventing invalid traffic.</li>
+      <li><strong>Third party:</strong> Google Ireland Limited / Google LLC (AdMob), under Google's privacy policy and ads guidance.</li>
+      <li><strong>Consent:</strong> users in the EEA, UK and Switzerland will see the Google UMP consent form, and ads will follow their choices. Users can reset their advertising ID or opt out of personalised ads in Android Settings.</li>
+      <li><strong>Optional:</strong> rewarded ads are watched only when you choose; the core game remains playable without watching them.</li>
+      <li><strong>Play Data safety:</strong> the form will be updated to "Device or other IDs (advertising ID) — collected and shared for advertising/marketing".</li>
+    </ul>
+
+    <h3><span class="lang-tag">EN</span>If Google Play Billing in-app purchases are integrated</h3>
+    <ul>
+      <li>Payments are processed by Google Play; the developer only sees the purchase receipt, product ID and purchase state. Payment details such as card numbers are never passed to the developer.</li>
+      <li>Receipt validation for granting and restoring purchases may be performed through a server or the Google Play Developer API, in which case purchase records are processed.</li>
+    </ul>
+
+    <h3><span class="lang-tag">EN</span>If online leaderboards or accounts are integrated</h3>
+    <ul>
+      <li>Only when you join a leaderboard are your nickname (name you enter), score and cleared stage stored on the server. Nothing is sent if you do not join.</li>
+      <li>Nickname and score are shown to other players for ranking purposes. You can request deletion via the contact address above.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  © 2026 Aether Vanguard: Starfall Protocol · 에테르 뱅가드: 스타폴 프로토콜 · Privacy Policy v1.0.0 (effective 2026-12-22) · <a href="mailto:bjimmykim@gmail.com">bjimmykim@gmail.com</a>
+</footer>
+
+</div>
+</body>
+</html>
